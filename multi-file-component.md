@@ -10,7 +10,7 @@
 //= require index.tpl
 //= require index.style
 <script lang="coffee">
-{
+vm = {
   data: ->
     members: []
     search: ''
